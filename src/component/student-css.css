@@ -1,0 +1,23 @@
+.stname {
+  font-family: 'Kanit', sans-serif;
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #f7b2ad; /* ชมพูพาสเทล */
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stno {
+  font-family: 'Kanit', sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #a3d8f4; /* ฟ้าพาสเทล */
+  padding: 10px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
